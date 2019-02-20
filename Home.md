@@ -1,5 +1,7 @@
 Welcome to the face-recog-api wiki!
 Next tasks:
-clean up code
-add a ranking system throough database
+1.clean up code
+2.add a ranking system through database
+3.check for spelling
+
 
